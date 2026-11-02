@@ -4,6 +4,8 @@ The Color Panel is intended for custom displays where surface color is part of t
 
 It does not require a block data source.
 
+Does not have collision.
+
 ## Size
 
 Color Panels can be resized up to:
