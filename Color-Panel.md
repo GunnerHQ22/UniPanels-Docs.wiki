@@ -2,7 +2,7 @@
 
 The Color Panel is intended for custom displays where surface color is part of the design.
 
-It does not require a block data source.
+It does not connect to a block data source.
 
 Does not have collision.
 
