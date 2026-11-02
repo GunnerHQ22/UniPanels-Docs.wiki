@@ -2,6 +2,10 @@
 
 The Texture Panel provides custom text and icon displays while allowing panel surfaces to use Minecraft block textures.
 
+It does not connect to a block data source.
+
+Does not have collision.
+
 ## Size
 
 Texture Panels can be resized up to:
