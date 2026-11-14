@@ -26,7 +26,8 @@ Texture Panels support:
 - entry color;
 - alignment;
 - scrolling;
-- synchronized groups.
+- synchronized groups;
+- toggled collision. 
 
 ## Texture Browser
 
