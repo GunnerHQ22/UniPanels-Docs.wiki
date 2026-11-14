@@ -26,7 +26,8 @@ Color Panels support:
 - entry color;
 - alignment;
 - scrolling;
-- synchronized groups.
+- synchronized groups;
+- toggled collision. 
 
 See [[Content Entries]].
 
