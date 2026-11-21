@@ -31,6 +31,10 @@ Depending on the panel type and entry configuration, the text may be:
 - a label;
 - a value associated with a configured source.
 
+## Word Wrap
+
+Word wrap enables paragraph mode, meaning all text will be displayed on the panel on multiple lines instead of a single line.
+
 ## Size
 
 Text size can be adjusted from the **Style** section.
@@ -76,7 +80,8 @@ Eligible Text Entries can scroll horizontally.
 Scrolling settings include:
 
 - Scroll enabled/disabled;
-- scrolling speed.
+- scrolling speed;
+- scrolling direction.
 
 When the entry is not part of a group, these settings belong to the individual Text Entry.
 
