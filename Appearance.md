@@ -68,7 +68,6 @@ This allows combinations such as:
 
 - full panel with body and border;
 - body only;
-- border only;
 - minimal content-focused displays.
 
 ## Context Inspector
