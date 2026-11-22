@@ -10,6 +10,7 @@ Supported panels can control:
 
 - Body visibility
 - Border visibility
+- Light emission toggle
 
 This makes it possible to create anything from a fully framed display to a more minimal panel where only the content remains visible.
 
