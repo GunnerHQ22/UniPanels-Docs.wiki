@@ -127,9 +127,9 @@ The panel's **Overview** shows chart counts, chart styles, history windows, auto
 
 Charts use their own sampling schedules for their selected history windows.
 
-The panel's normal refresh interval and **Eco mode** do not replace those chart sampling schedules.
+The panel's normal refresh interval and **Eco mode** do not replace those chart sampling schedules. Charts continue acquiring their selected numerical values on schedule even when no source block-state change occurs.
 
-Eco mode therefore does not change a 1-minute chart into a slower history window.
+Eco mode therefore does not change a 1-minute chart into a slower history window. This differs from ordinary source readouts and indicators, which need Normal polling for numerical changes without a block-state change. See [[Refresh Rate and Eco Mode]].
 
 ## Saved History and Copying
 
@@ -137,7 +137,7 @@ Recorded chart history is saved with the panel.
 
 The [[Data Display Probe]] can copy chart configuration as part of supported panel settings, but it does not duplicate live chart history.
 
-After pasting, check the destination panel's source assignments. The **All Settings** copy scope excludes source links.
+Pasting requires the same panel type. After pasting, check the destination panel's source assignments. The **All** copy scope excludes source links and polling settings; use the dedicated Sources scope to transfer Advanced Panel links.
 
 ## Typical Uses
 

@@ -1,6 +1,6 @@
 # Groups and Synchronized Scrolling
 
-Groups allow multiple Text and Icon Entries to move together as one synchronized scrolling composition.
+Groups allow eligible Content Entries to move together as one synchronized scrolling composition, including text, icons and source-based values.
 
 They are useful when several separate entries should keep their spacing and alignment while scrolling across the panel.
 
@@ -54,6 +54,8 @@ Available members can include:
 - Text Entries;
 - Icon Entries.
 
+Eligible source-data entries can also be added. The member list shows which configured entries are available. Chart Entries are excluded from synchronized groups; see [[Charts]].
+
 An entry belongs to one group at a time.
 
 If an entry is moved from one group to another, its membership is updated rather than duplicated.
@@ -84,6 +86,12 @@ Joining a group does **not** automatically turn scrolling on.
 
 This prevents entries from unexpectedly starting to move simply because they were assigned to a group.
 
+## Group Direction
+
+When group scrolling is enabled, choose **Left**, **Right**, **Up** or **Down**, relative to the panel face.
+
+All members use the group's direction as well as its scrolling state and speed. Their relative positions remain intact.
+
 ## Group Speed
 
 Each group has its own scrolling speed.
@@ -91,6 +99,10 @@ Each group has its own scrolling speed.
 While an entry belongs to a group, the group's speed controls its scrolling movement.
 
 All members receive the same physical movement even when their individual sizes differ.
+
+Equivalent group and individual speed settings use matching movement speeds. Changing an entry's size does not add a separate speed multiplier.
+
+From an entry already assigned to a group, the **Group** control opens that group's settings.
 
 ## Individual Settings
 
@@ -145,3 +157,5 @@ A group might contain:
 When the group scrolls, all three entries move together while keeping their original spacing.
 
 This allows separate configurable entries to behave like one visual object without requiring them to be merged into a special combined entry type.
+
+See [[Content Entries]], [[Text Entries]], [[Icon Entries]] and [[Charts]].

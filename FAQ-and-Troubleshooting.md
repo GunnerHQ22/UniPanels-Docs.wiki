@@ -72,6 +72,32 @@ The refresh interval can be configured from:
 
 See [[Refresh Rate and Eco Mode]].
 
+## Why do energy or inventory values stop changing in Eco mode?
+
+Eco mode detects source block-state changes. A stored energy amount, fluid level or inventory count can change without a block-state change.
+
+Switch to **Normal** polling for timed updates to ordinary readouts and indicators. Charts have their own sampling schedules in either mode. See [[Refresh Rate and Eco Mode]].
+
+## Which panels support charts and indicators?
+
+- **Basic Panel** — linear and radial indicators using its local source.
+- **Advanced Panel** — linear and radial indicators, plus line and bar charts using linked sources.
+- **Color and Texture Panels** — decorative text and icons.
+
+Charts use 1-, 5- or 30-minute history windows with up to 60 samples. See [[Indicators]], [[Charts]] and [[Panel Types]].
+
+## Why is a new chart empty or not showing a full history window?
+
+Select an available numerical source value and allow time for samples to accumulate. A full chart is not created immediately from past machine activity.
+
+Check that the linked source is loaded, still exposes the selected value and is within the Advanced Panel's linking range. Changing the source configuration can reset the corresponding history.
+
+## Can I copy a panel's settings?
+
+Yes. Use the [[Data Display Probe]] in Copy Panel and Paste Panel modes. Shift-scroll in Copy mode selects All, Appearance, Content, Groups, Sources or Dimensions.
+
+The destination must be the same panel type. All excludes source links and polling; the dedicated Sources scope transfers those Advanced Panel settings. Chart history is not duplicated.
+
 ## Why is an entry using a different scroll speed?
 
 Check whether the entry belongs to a synchronized group.
@@ -110,6 +136,12 @@ Yes.
 Text and Icon Entries can belong to the same synchronized scrolling group.
 
 They move together while preserving their relative positions.
+
+## Can entries scroll vertically or wrap text?
+
+Eligible entries and synchronized groups support Left, Right, Up and Down scrolling. Custom Text Entries also support optional word wrapping and multiline editing.
+
+Wrapping does not enlarge the panel; check text size and placement in Live Preview. See [[Text Entries]] and [[Groups and Synchronized Scrolling]].
 
 ## Can I resize every panel?
 
@@ -191,6 +223,22 @@ Open:
 and use the Body and Border visibility controls.
 
 See [[Appearance]].
+
+## Can Color and Texture Panels have physical collision?
+
+Yes. Enable **Dimensions → Collision**. It is Off by default and follows the configured thickness across expanded panel parts.
+
+Body and border visibility are independent: hiding the body does not disable enabled collision. Basic and Advanced Panels retain their existing collision behavior.
+
+See [[Dimensions]].
+
+## Why does FPS drop even when server tick performance is good?
+
+Drawing visible content is client work; collecting source values is server work. A large number of populated panels can be expensive to draw even when server tick times are low.
+
+Eco mode reduces some data-update work, but does not stop visible content from being drawn. Compare the same scene while looking toward and away from the panels, and include visible panel count, entry types, graphics settings and a client/render-thread profile when reporting the issue.
+
+More Overlays light scanning can also cause severe slowdowns near large installations. See [[Known Issues]].
 
 ## Why is the Live Preview not showing the navigation menu?
 
@@ -284,3 +332,7 @@ The existing feature set is usable, but:
 - [[Dimensions]]
 - [[Compatibility]]
 - [[Known Issues]]
+- [[Indicators]]
+- [[Charts]]
+- [[Data Display Probe]]
+- [[Refresh Rate and Eco Mode]]

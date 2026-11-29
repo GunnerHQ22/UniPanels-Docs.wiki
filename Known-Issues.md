@@ -17,17 +17,19 @@ Possible changes may include:
 - new content/layout features;
 - changes based on player feedback.
 
-## Build / Development Environment
+## Large Installations and FPS
 
-Some development environments may fail before Java compilation because of Gradle or native dependency issues.
+Rendering has been improved through shared drawing work and reuse of unchanged content. Large numbers of populated panels can still be expensive to draw, particularly with charts, indicators, icons and text visible together.
 
-Examples seen during development include failures involving:
+Development stress tests used a 48 × 48 wall of 2,304 single Advanced Panels. These are extreme tests, not a recommended size or an FPS guarantee. Good server tick performance and low client FPS can occur at the same time.
 
-- NeoForge Gradle plugin resolution;
-- `native-platform.dll`;
-- restricted/offline Gradle environments.
+Normal/Eco polling settings affect data updates, not whether visible content is drawn each frame. See [[Refresh Rate and Eco Mode]].
 
-These development-environment failures do not necessarily indicate a problem with the mod's Java code.
+## More Overlays Light Scanning
+
+More Overlays light scanning has caused severe slowdowns near large panel installations. A dedicated fix for that interaction is not included in the current update.
+
+If investigating that slowdown, compare the same scene with its light overlay enabled and disabled.
 
 ## GUI Compatibility
 
@@ -80,7 +82,7 @@ Synchronized scrolling groups are functional, but advanced group composition fea
 Current Groups focus on:
 
 - membership;
-- synchronized horizontal scrolling;
+- synchronized horizontal or vertical scrolling;
 - shared speed;
 - preserving relative entry positions.
 
@@ -88,11 +90,29 @@ Features such as a dedicated freeform composition canvas or advanced group-relat
 
 ## Text Layout
 
-Text Entries currently focus on single-line display behavior.
+Custom Text Entries support multiline editing and optional word wrapping.
 
-Automatic paragraph-style word wrapping is not currently implemented.
+Wrapping does not enlarge the panel. Long text can still exceed the visible face depending on size and alignment, so use Live Preview and adjust placement or scrolling as needed.
 
-Long text may therefore be better suited to scrolling until additional text-layout options are added.
+See [[Text Entries]].
+
+## Eco Mode and Changing Values
+
+Eco mode detects source block-state changes. Energy, fluid and inventory values can change without such a state change; use Normal polling when those ordinary readouts or indicators need timed updates.
+
+Charts have their own sampling schedules in either mode. See [[Refresh Rate and Eco Mode]].
+
+## Supported Entry Types
+
+Indicators are available on Basic and Advanced Panels. Charts are available on Advanced Panels. Color and Texture Panels support decorative text and icons, rather than linked source values, indicators or charts.
+
+See [[Panel Types]], [[Indicators]] and [[Charts]].
+
+## Validation Scope
+
+Focused user testing and automated checks cover the current GUI and rendering work. Multiplayer environments, Fabulous graphics and shader packs still need broader validation.
+
+Decorative collision has been exercised at different sizes, thicknesses and orientations; save/reload and multiplayer synchronization still need dedicated regression confirmation. Targeted probe-rendering fixes and Iceberg tooltip compatibility also need final in-game regression checks.
 
 ## Texture Mapping
 

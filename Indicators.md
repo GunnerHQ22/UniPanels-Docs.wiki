@@ -150,17 +150,23 @@ Radial fills, backgrounds and borders also support angular gradients. Needle gra
 
 Use the indicator's layout controls to position it within the panel.
 
+
 Enable **Live Preview** to inspect its size, shape, label, colors and gradients while editing.
 
 The panel's **Overview** shows indicator counts, shapes, radial coverage, source assignments, range-bound modes and configured gradients when applicable.
 
+## Data Updates
+
+Indicators use the panel's refreshed source data. In Normal mode this follows the selected refresh interval. Eco mode responds to source block-state changes; numerical energy, fluid or inventory changes without a block-state change need Normal polling for timed indicator updates.
+
+See [[Refresh Rate and Eco Mode]].
 ## Copying Settings
 
 Indicator settings can be transferred to compatible panels using the [[Data Display Probe]].
 
 After pasting, check that the destination panel's source slots expose the values referenced by the indicator.
 
-The **All Settings** copy scope excludes source links.
+Pasting requires the same panel type. The **All** copy scope excludes source links and polling settings; use the dedicated Sources scope when transferring Advanced Panel links.
 
 ## Typical Uses
 

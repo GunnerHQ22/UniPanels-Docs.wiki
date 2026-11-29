@@ -99,6 +99,18 @@ Use **Use This Value** to assign the selected value using the existing source co
 
 The selected value remains associated with the current source slot.
 
+## Values, Indicators and Charts
+
+The value browser can be used to add a source value to Content or select a value for an entry being configured.
+
+- Ordinary source entries display the selected value and its supported formatting.
+- [[Indicators]] use a numerical current value, with manually entered or source-selected range bounds. They are available on Basic and Advanced Panels.
+- [[Charts]] use a numerical value from an Advanced Panel's linked sources and record it over a selected history window.
+
+When choosing a chart or indicator source, select a numerical value. A text, boolean or otherwise unsupported value cannot serve as a numerical chart/indicator input. The selected source can still offer such values for ordinary readouts.
+
+Advanced Panel indicators can use current, minimum and maximum values from different linked slots. Basic Panel indicators use the local source slot.
+
 ## Searching Source Data
 
 The Source Data Browser includes search.
@@ -150,6 +162,16 @@ This includes:
 - Eco mode.
 
 See [[Refresh Rate and Eco Mode]].
+
+Normal mode refreshes at the selected interval. Eco mode reacts to detected source **block-state changes**, so changing energy, inventory or fluid values without a state change need Normal polling for ordinary source readouts and indicators. Charts use their own sampling schedules in either mode.
+
+## Missing, Replaced or Unloaded Sources
+
+Missing or broken source blocks appear as **No Source**. Inspect the linked slot, source position and available categories when a previously selected value becomes unavailable.
+
+A linked position does not keep a source chunk loaded. Data collection requires the source to be loaded and expose the requested value.
+
+Link Sources mode on the probe applies its recorded slot set to an Advanced Panel. Check all recorded slots before replacing an existing set. Copying **All** panel settings does not copy source links or polling; the probe's dedicated **Sources** copy scope does.
 
 ## Data Availability
 

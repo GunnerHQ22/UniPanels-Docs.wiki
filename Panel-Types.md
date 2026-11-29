@@ -1,13 +1,96 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>Panel Types</span></h1><p><span>UniPanels provides several panel types designed for different uses.</span></p>
+# Panel Types
+
+UniPanels provides several panel types designed for different uses.
+
 Panel | Purpose | Maximum face size
--- | -- | --
-Basic Panel | Displays data from the block directly behind it. | 1 × 1
-Advanced Panel | Displays data from up to four probe-linked source blocks. | 3 × 3
+--- | --- | ---
+Basic Panel | Local source readouts and indicators from the block behind it. | 1 × 1
+Advanced Panel | Up to four linked sources, indicators and historical charts. | 3 × 3
 Color Panel | Displays custom text and icons on configurable colored surfaces. | 9 × 9
 Texture Panel | Displays custom text and icons on surfaces using block textures. | 9 × 9
 
-<p><span>UniPanels also includes the </span><strong><span>Data Display Probe</span></strong><span>, which is used to link source blocks to an Advanced Panel.</span></p><h2><span>Common Panel Features</span></h2><p><span>Depending on the panel type, UniPanels supports:</span></p><ul><li><p><span>custom text;</span></p></li><li><p><span>item icons;</span></p></li><li><p><span>entry alignment;</span></p></li><li><p><span>configurable entry size;</span></p></li><li><p><span>scrolling;</span></p></li><li><p><span>synchronized scrolling groups;</span></p></li><li><p><span>body and border visibility;</span></p></li><li><p><span>adjustable thickness;</span></p></li><li><p><span>wall, floor and ceiling placement;</span></p></li><li><p><span>live configuration preview.</span></p></li></ul><h2><span>Basic Panel</span></h2><p><span>The Basic Panel is designed for simple local machine or block readouts.</span></p><p><span>It automatically uses the block directly behind it as its source.</span></p><p><span>See [[Basic Panel]].</span></p><h2><span>Advanced Panel</span></h2><p><span>The Advanced Panel is intended for larger information displays and remote data collection.</span></p><p><span>It can use up to four sources linked with a Data Display Probe.</span></p><p><span>See [[Advanced Panel]].</span></p><h2><span>Color Panel</span></h2><p><span>The Color Panel focuses on custom text and icon displays with configurable surface colors.</span></p><p><span>See [[Color Panel]].</span></p><h2><span>Texture Panel</span></h2><p><span>The Texture Panel allows custom text and icons to be displayed on surfaces using Minecraft block textures.</span></p><p><span>See [[Texture Panel]].</span></p><h2><span>Data Display Probe</span></h2><p><span>The Data Display Probe records remote source blocks for use with the Advanced Panel.</span></p><p><span>See [[Data Display Probe]].</span></p></body></html><!--EndFragment-->
-</body>
-</html>
+UniPanels also includes the **Data Display Probe**, which links source blocks to Advanced Panels and copies or pastes supported panel settings.
+
+## Content and Collision Support
+
+| Feature | Basic | Advanced | Color | Texture |
+| --- | --- | --- | --- | --- |
+| Custom text and item icons | Yes | Yes | Yes | Yes |
+| Source-based readouts | Local block | Up to 4 linked slots | No | No |
+| Linear and radial indicators | Yes | Yes | No | No |
+| Line and bar charts | No | Yes | No | No |
+| Optional decorative collision toggle | No | No | Yes, Off by default | Yes, Off by default |
+
+The decorative Collision toggle does not change Basic or Advanced Panel collision behavior.
+
+See [[Content Entries]], [[Indicators]], [[Charts]] and [[Dimensions]].
+
+## Common Panel Features
+
+Depending on the panel type, UniPanels supports:
+
+- custom text;
+
+- item icons;
+
+- entry alignment;
+
+- configurable entry size;
+
+- scrolling;
+
+- synchronized scrolling groups;
+
+- horizontal or vertical scrolling and optional word wrapping for custom text;
+
+- chart history and indicator gradients on supporting panel types;
+
+- body and border visibility;
+
+- adjustable thickness;
+
+- wall, floor and ceiling placement;
+
+- live configuration preview.
+
+## Basic Panel
+
+The Basic Panel is designed for simple local machine or block readouts.
+
+It automatically uses the block directly behind it as its source.
+
+It supports numerical linear and radial indicators on its fixed 1 × 1 face. No probe linking is required.
+
+See [[Basic Panel]].
+
+## Advanced Panel
+
+The Advanced Panel is intended for larger information displays and remote data collection.
+
+It can use up to four sources linked with a Data Display Probe.
+
+It supports linear and radial indicators and is the panel type that offers line/bar chart history. Its face can expand up to 3 × 3 blocks; linked sources must be within 32 blocks.
+
+See [[Advanced Panel]].
+
+## Color Panel
+
+The Color Panel focuses on custom text and icon displays with configurable surface colors.
+
+Its face can expand up to 9 × 9 blocks, and optional physical collision is controlled under Dimensions independently of body/border visibility.
+
+See [[Color Panel]].
+
+## Texture Panel
+
+The Texture Panel allows custom text and icons to be displayed on surfaces using Minecraft block textures.
+
+Its face can expand up to 9 × 9 blocks with per-surface texture mapping and optional physical collision under Dimensions.
+
+See [[Texture Panel]].
+
+## Data Display Probe
+
+The Data Display Probe provides Link Sources, Copy Panel and Paste Panel modes. Copy scopes include All, Appearance, Content, Groups, Sources and Dimensions. Pasting requires the same panel type; All excludes source links and polling settings.
+
+See [[Data Display Probe]].

@@ -1,14 +1,221 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>Content Entries</span></h1><p><span>The </span><strong><span>Content</span></strong><span> page controls which entries appear on a UniPanels panel and how they are arranged.</span></p><p><span>Available entry types depend on the panel:</span></p>
+# Content Entries
+
+The **Content** page controls which entries appear on a UniPanels panel and how they are arranged.
+
+Available entry types depend on the panel:
+
 Entry type | Basic Panel | Advanced Panel | Color / Texture Panels
--- | -- | -- | --
+--- | --- | --- | ---
 Custom text | Yes | Yes | Yes
 Item icons | Yes | Yes | Yes
 Source-based values | Yes | Yes | No
 Linear and radial indicators | Yes | Yes | No
 Line and bar charts | No | Yes | No
 
-<p><span>Scrolling and synchronized groups control how eligible entries move; they are not separate entry types.</span></p><h2><span>Content List</span></h2><p><span>The Content page shows the entries currently configured on the panel.</span></p><p><span>From here you can:</span></p><ul><li><p><span>add supported entry types;</span></p></li><li><p><span>open an entry’s editor;</span></p></li><li><p><span>move entries up or down;</span></p></li><li><p><span>remove entries.</span></p></li></ul><p><span>Entry order is preserved. You can reorganize a panel without deleting and recreating its entries.</span></p><h2><span>Adding Content</span></h2><p><span>The available buttons are:</span></p><ul><li><p><strong><span>+ Text</span></strong><span> — creates a custom Text Entry.</span></p></li><li><p><strong><span>+ Icon</span></strong><span> — creates an Icon Entry.</span></p></li><li><p><strong><span>+ Indicator</span></strong><span> — creates an Indicator Entry on Basic and Advanced Panels.</span></p></li><li><p><strong><span>+ Chart</span></strong><span> — creates a Chart Entry on Advanced Panels.</span></p></li></ul><p><span>New entries open in their dedicated editors.</span></p><p><span>Source-based data entries are added by browsing the values available under </span><strong><span>Sources</span></strong><span>. Once selected for display, they also appear in the Content list.</span></p><p><span>See [[Data Sources]] and [[Source Data Categories]].</span></p><h2><span>Text Entries</span></h2><p><span>Text Entries display custom text such as headings, labels, descriptions and signs.</span></p><p><span>Available controls include:</span></p><ul><li><p><span>text content;</span></p></li><li><p><span>size and color;</span></p></li><li><p><span>alignment and placement;</span></p></li><li><p><span>optional word wrapping;</span></p></li><li><p><span>horizontal or vertical scrolling;</span></p></li><li><p><span>scrolling speed;</span></p></li><li><p><span>synchronized group membership.</span></p></li></ul><p><span>See [[Text Entries]].</span></p><h2><span>Icon Entries</span></h2><p><span>Icon Entries display item icons selected through a searchable browser.</span></p><p><span>Supported controls include icon selection, label settings, size, alignment, placement, scrolling and group membership.</span></p><p><span>See [[Icon Entries]].</span></p><h2><span>Source-Based Values</span></h2><p><span>Source-based entries display values exposed by a connected block.</span></p><p><span>The Basic Panel reads its local source. The Advanced Panel can use values from up to four linked source slots.</span></p><p><span>Formatting controls depend on the selected value and include labels, prefixes, suffixes, numerical precision and supported display options.</span></p><p><span>Available values depend on the source block and installed data providers.</span></p><p><span>See [[Data Sources]].</span></p><h2><span>Chart Entries</span></h2><p><span>Chart Entries are available on </span><strong><span>Advanced Panels</span></strong><span>.</span></p><p><span>They display a selected numerical source value over time as a </span><strong><span>line chart</span></strong><span> or </span><strong><span>bar chart</span></strong><span>.</span></p><p><span>Supported settings include:</span></p><ul><li><p><strong><span>1-, 5- or 30-minute</span></strong><span> history windows;</span></p></li><li><p><span>automatic or fixed Y-axis ranges;</span></p></li><li><p><span>chart size, placement and colors;</span></p></li><li><p><span>line width, marker size or bar width, where applicable;</span></p></li><li><p><span>axes, labels and grid visibility;</span></p></li><li><p><span>line-chart marker visibility;</span></p></li><li><p><span>optional current-value display.</span></p></li></ul><p><span>Each chart retains up to </span><strong><span>60 samples</span></strong><span> and uses its own sampling schedule for the selected history window.</span></p><p><span>Charts do not participate in synchronized scrolling groups.</span></p><h2><span>Indicator Entries</span></h2><p><span>Indicator Entries are available on </span><strong><span>Basic and Advanced Panels</span></strong><span>.</span></p><p><span>They display a numerical source value within a configured minimum and maximum range.</span></p><p><span>Choose between:</span></p><ul><li><p><strong><span>Linear indicators</span></strong><span> — horizontal or vertical bars.</span></p></li><li><p><strong><span>Radial indicators</span></strong><span> — </span><strong><span>180°, 270° or 360°</span></strong><span> arcs with configurable rotation, fill direction and an optional needle.</span></p></li></ul><p><span>Minimum and maximum bounds can be entered manually or selected from numerical source values.</span></p><p><span>Indicator editors also provide:</span></p><ul><li><p><span>continuous or segmented fills;</span></p></li><li><p><span>tick marks;</span></p></li><li><p><span>background and border controls;</span></p></li><li><p><span>value-label formatting and placement;</span></p></li><li><p><span>size and geometry controls;</span></p></li><li><p><span>gradients for fills, backgrounds, borders and radial needles.</span></p></li></ul><p><span>Gradient controls include adjustable color points, positions, opacity, smooth or stepped transitions, reversal and supported mapping options.</span></p><h2><span>Editing Entries</span></h2><p><span>Selecting an entry opens its editor inside the UniPanels workspace.</span></p><p><span>The controls shown depend on the entry type. Text, icons, charts and indicators each expose the settings relevant to their content.</span></p><p><span>Use </span><strong><span>Back</span></strong><span> and </span><strong><span>Forward</span></strong><span> to navigate between pages. Pressing </span><strong><span>Escape</span></strong><span> from an entry editor returns to Content before closing the panel GUI.</span></p><h2><span>Scrolling</span></h2><p><span>Eligible entries can scroll independently, with their own direction and speed.</span></p><p><span>Custom text also supports optional word wrapping.</span></p><p><span>Entries assigned to synchronized groups use the group’s movement settings while grouped.</span></p><p><span>See [[Groups and Synchronized Scrolling]].</span></p><h2><span>Groups</span></h2><p><span>Eligible text, icon and source-data entries can be combined into synchronized scrolling groups.</span></p><p><span>Grouped entries preserve their relative positions and alignment while moving together, including when their sizes differ.</span></p><p><span>Individual settings are retained and become active again when an entry leaves the group.</span></p><h2><span>Live Preview</span></h2><p><span>The left-side navigation area can be switched to </span><strong><span>Live Preview</span></strong><span> while editing.</span></p><p><span>Use it to inspect supported visual changes, including:</span></p><ul><li><p><span>text and icon selection;</span></p></li><li><p><span>size, color and alignment;</span></p></li><li><p><span>scrolling;</span></p></li><li><p><span>chart appearance;</span></p></li><li><p><span>indicator geometry, labels and gradients.</span></p></li></ul><p><span>The preview lets you review the display without closing the configuration GUI.</span></p><h2><span>Overview</span></h2><p><span>The </span><strong><span>Overview</span></strong><span> page summarizes the panel’s configured content.</span></p><p><span>It shows separate counts for text, icons, source data, charts and indicators where applicable. Additional chart, indicator and gradient details appear when those entries are present.</span></p><div><hr></div><p><span>See:</span></p><ul><li><p><span>[[Text Entries]]</span></p></li><li><p><span>[[Icon Entries]]</span></p></li><li><p><span>[[Data Sources]]</span></p></li><li><p><span>[[Source Data Categories]]</span></p></li><li><p><span>[[Groups and Synchronized Scrolling]]</span></p></li><li><p><span>[[Basic Panel]]</span></p></li><li><p><span>[[Advanced Panel]]</span></p></li></ul><!--EndFragment-->
-</body>
-</html>
+Scrolling and synchronized groups control how eligible entries move; they are not separate entry types.
+
+## Content List
+
+The Content page shows the entries currently configured on the panel.
+
+From here you can:
+
+- add supported entry types;
+
+- open an entry’s editor;
+
+- move entries up or down;
+
+- remove entries.
+
+Entry order is preserved. You can reorganize a panel without deleting and recreating its entries.
+
+## Adding Content
+
+The available buttons are:
+
+- **+ Text** — creates a custom Text Entry.
+
+- **+ Icon** — creates an Icon Entry.
+
+- **+ Indicator** — creates an Indicator Entry on Basic and Advanced Panels.
+
+- **+ Chart** — creates a Chart Entry on Advanced Panels.
+
+New entries open in their dedicated editors.
+
+Source-based data entries are added by browsing the values available under **Sources**. Once selected for display, they also appear in the Content list.
+
+See [[Data Sources]] and [[Source Data Categories]].
+
+## Text Entries
+
+Text Entries display custom text such as headings, labels, descriptions and signs.
+
+Available controls include:
+
+- text content;
+
+- size and color;
+
+- alignment and placement;
+
+- optional word wrapping;
+
+- horizontal or vertical scrolling;
+
+- scrolling speed;
+
+- synchronized group membership.
+
+See [[Text Entries]].
+
+## Icon Entries
+
+Icon Entries display item icons selected through a searchable browser.
+
+Supported controls include icon selection, label settings, size, alignment, placement, scrolling and group membership.
+
+See [[Icon Entries]].
+
+## Source-Based Values
+
+Source-based entries display values exposed by a connected block.
+
+The Basic Panel reads its local source. The Advanced Panel can use values from up to four linked source slots.
+
+Formatting controls depend on the selected value and include labels, prefixes, suffixes, numerical precision and supported display options.
+
+Available values depend on the source block and installed data providers.
+
+See [[Data Sources]].
+
+## Chart Entries
+
+Chart Entries are available on **Advanced Panels**.
+
+They display a selected numerical source value over time as a **line chart** or **bar chart**.
+
+Supported settings include:
+
+- **1-, 5- or 30-minute** history windows;
+
+- automatic or fixed Y-axis ranges;
+
+- chart size, placement and colors;
+
+- line width, marker size or bar width, where applicable;
+
+- axes, labels and grid visibility;
+
+- line-chart marker visibility;
+
+- optional current-value display.
+
+Each chart retains up to **60 samples** and uses its own sampling schedule for the selected history window.
+
+Charts do not participate in synchronized scrolling groups.
+
+See [[Charts]] for source selection, sampling schedules and chart settings.
+
+## Indicator Entries
+
+Indicator Entries are available on **Basic and Advanced Panels**.
+
+They display a numerical source value within a configured minimum and maximum range.
+
+Choose between:
+
+- **Linear indicators** — horizontal or vertical bars.
+
+- **Radial indicators** — **180°, 270° or 360°** arcs with configurable rotation, fill direction and an optional needle.
+
+Minimum and maximum bounds can be entered manually or selected from numerical source values.
+
+Indicator editors also provide:
+
+- continuous or segmented fills;
+
+- tick marks;
+
+- background and border controls;
+
+- value-label formatting and placement;
+
+- size and geometry controls;
+
+- gradients for fills, backgrounds, borders and radial needles.
+
+Gradient controls include adjustable color points, positions, opacity, smooth or stepped transitions, reversal and supported mapping options.
+
+See [[Indicators]] for linear/radial options, range bounds, gradients and value formatting.
+
+## Editing Entries
+
+Selecting an entry opens its editor inside the UniPanels workspace.
+
+The controls shown depend on the entry type. Text, icons, charts and indicators each expose the settings relevant to their content.
+
+Use **Back** and **Forward** to navigate between pages. Pressing **Escape** from an entry editor returns to Content before closing the panel GUI.
+
+## Scrolling
+
+Eligible entries can scroll independently, with their own direction and speed.
+
+Custom text also supports optional word wrapping.
+
+Entries assigned to synchronized groups use the group’s movement settings while grouped.
+
+See [[Groups and Synchronized Scrolling]].
+
+## Groups
+
+Eligible text, icon and source-data entries can be combined into synchronized scrolling groups.
+
+Grouped entries preserve their relative positions and alignment while moving together, including when their sizes differ.
+
+Individual settings are retained and become active again when an entry leaves the group.
+
+## Live Preview
+
+The left-side navigation area can be switched to **Live Preview** while editing.
+
+Use it to inspect supported visual changes, including:
+
+- text and icon selection;
+
+- size, color and alignment;
+
+- scrolling;
+
+- chart appearance;
+
+- indicator geometry, labels and gradients.
+
+The preview lets you review the display without closing the configuration GUI.
+
+## Overview
+
+The **Overview** page summarizes the panel’s configured content.
+
+It shows separate counts for text, icons, source data, charts and indicators where applicable. Additional chart, indicator and gradient details appear when those entries are present.
+
+---
+
+See:
+
+- [[Text Entries]]
+
+- [[Icon Entries]]
+
+- [[Data Sources]]
+
+- [[Source Data Categories]]
+
+- [[Groups and Synchronized Scrolling]]
+
+- [[Basic Panel]]
+
+- [[Advanced Panel]]
+- [[Indicators]]
+- [[Charts]]

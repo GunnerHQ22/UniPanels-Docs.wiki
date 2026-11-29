@@ -9,7 +9,7 @@
 [[Basic Panel]] · [[Advanced Panel]] · [[Color Panel]] · [[Texture Panel]] · [[Data Display Probe]]
 
 **Content**  
-[[Content Entries]] · [[Text Entries]] · [[Icon Entries]] · [[Groups and Synchronized Scrolling]]
+[[Content Entries]] · [[Text Entries]] · [[Icon Entries]] · [[Indicators]] · [[Charts]] · [[Groups and Synchronized Scrolling]]
 
 **Data**  
 [[Data Sources]] · [[Source Data Categories]] · [[Refresh Rate and Eco Mode]] · [[Compatibility]]

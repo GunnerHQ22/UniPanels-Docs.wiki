@@ -4,7 +4,7 @@ The Color Panel is intended for custom displays where surface color is part of t
 
 It does not connect to a block data source.
 
-Does not have collision.
+Physical collision is optional and **Off by default**. Enable it under **Dimensions → Collision** when needed.
 
 ## Size
 
@@ -27,7 +27,7 @@ Color Panels support:
 - alignment;
 - scrolling;
 - synchronized groups;
-- toggled collision. 
+- optional word wrapping for custom text.
 
 See [[Content Entries]].
 
@@ -38,6 +38,20 @@ The panel surface can use configurable colors.
 Body and border visibility can also be controlled.
 
 See [[Appearance]].
+
+## Placement and Collision
+
+Color Panels support wall, floor and ceiling placement.
+
+When Collision is enabled, the main block and expanded panel parts follow the configured thickness. Collision is independent of body and border visibility: hiding a surface does not turn collision off.
+
+Color Panels support text and icons; source values, indicators and charts require a data-driven panel. Indicator gradients are configured on [[Indicators]], rather than on Color Panel surfaces.
+
+See [[Dimensions]] and [[Panel Types]].
+
+## Copying Settings
+
+The [[Data Display Probe]] can copy and paste supported settings between Color Panels. The destination must be the same panel type.
 
 ## Typical Uses
 
@@ -54,6 +68,7 @@ Examples include:
 
 See:
 
-- [[Data Sources]]
-- [[Source Data Categories]]
+- [[Content Entries]]
+- [[Dimensions]]
+- [[Appearance]]
 - [[Compatibility]]

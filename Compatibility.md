@@ -80,6 +80,22 @@ Possible reasons include:
 - the integration does not currently provide that specific value;
 - the source block exposes different information from another block of the same mod.
 
+## Item Browsers and GUI Overlays
+
+UniPanels includes workspace and input handling for recipe/item-browser overlays and preserves controls injected by other mods when rebuilding its pages.
+
+Targeted testing has covered JEI overlay rearrangement and mouse targeting in ATM10 7.0 on NeoForge 21.1.228, and EMI overlay resizing on NeoForge 21.1.200. REI and The One Probe interactions have also received focused development testing; this is not a blanket compatibility claim for every version or modpack.
+
+Optional Iceberg tooltip handling isolates panel tooltip border colors from unrelated items. Final in-game regression checks for that interaction remain pending.
+
+## More Overlays
+
+More Overlays light scanning has caused severe slowdowns near large panel installations. A dedicated fix is not included in the current update. See [[Known Issues]].
+
+## Graphics and Multiplayer
+
+Rendering improvements have received focused checks and user stress testing. Fabulous graphics, shader packs and multiplayer combinations still need broader validation.
+
 ## Mod Updates
 
 Compatibility may be affected when supported mods change their APIs or internal data structures.

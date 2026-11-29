@@ -19,6 +19,8 @@ Open the panel editor and go to:
 
 A new Text Entry is added to the panel and can then be configured from its editor.
 
+**+ Text** creates custom text. To display a changing block value, browse **Sources** and add that source value instead. Source-based text offers formatting for the selected value; it does not turn the source into freely editable custom text.
+
 ## General
 
 The General section contains the main text value.
@@ -33,7 +35,11 @@ Depending on the panel type and entry configuration, the text may be:
 
 ## Word Wrap
 
-Word wrap enables paragraph mode, meaning all text will be displayed on the panel on multiple lines instead of a single line.
+Custom Text Entries support optional **Wrap** and a paragraph editor for multiline text.
+
+Word wrapping breaks long custom text across multiple lines within the available display area. It does not enlarge the panel; size and placement still determine how much text fits inside the face.
+
+Source-based value entries do not use the custom-text word-wrap option.
 
 ## Size
 
@@ -75,13 +81,15 @@ Fine horizontal and vertical positioning can also be adjusted using the alignmen
 
 ## Scrolling
 
-Eligible Text Entries can scroll horizontally.
+Eligible Text Entries can scroll horizontally or vertically.
 
 Scrolling settings include:
 
 - Scroll enabled/disabled;
 - scrolling speed;
 - scrolling direction.
+
+Available directions are **Left**, **Right**, **Up** and **Down**, relative to the panel face.
 
 When the entry is not part of a group, these settings belong to the individual Text Entry.
 
@@ -125,8 +133,10 @@ The preview can be zoomed and rotated without closing the editor.
 
 ## Returning to Content
 
-Use **Back** to return to the Content list.
+Use **Back**, or press **Escape** from the entry editor, to return to the Content list.
 
 The browser-style navigation system also allows you to use **Forward** to return to the Text Entry editor if needed.
 
 Your entry settings remain associated with the panel while navigating between pages.
+
+See [[Content Entries]] and [[Data Sources]].

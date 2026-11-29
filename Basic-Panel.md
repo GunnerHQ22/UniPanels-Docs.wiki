@@ -115,9 +115,11 @@ Text, icons and data entries can be placed in synchronized groups so they move t
 The Basic Panel provides two update options:
 
 - **Regular polling** — refresh source data at the selected interval.
-- **Eco mode** — refresh when source changes are detected.
+- **Eco mode** — refresh when source block-state changes are detected.
 
 Update settings control data refreshes. Available information still depends on the source block and its supported data providers.
+
+Energy, fluid or inventory values may change without a block-state change. Use Normal polling for timed updates to those values and their indicators. See [[Refresh Rate and Eco Mode]].
 
 ## Configuration GUI
 
@@ -166,3 +168,5 @@ See:
 - [[Source Data Categories]]
 - [[Advanced Panel]]
 - [[Compatibility]]
+- [[Indicators]]
+- [[Refresh Rate and Eco Mode]]

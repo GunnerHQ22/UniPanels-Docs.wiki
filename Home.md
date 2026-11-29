@@ -2,7 +2,7 @@
 
 Welcome to the official documentation for **UniPanels**.
 
-UniPanels is a configurable in-world display panel mod for **Minecraft 1.21.1** using **NeoForge**.
+UniPanels is a configurable in-world display panel mod for **Minecraft 1.21.1** using **NeoForge 21.1.200 or newer**.
 
 It allows you to create native Minecraft display panels using:
 
@@ -17,6 +17,8 @@ It allows you to create native Minecraft display panels using:
 - scrolling content
 - synchronized groups
 - configurable panel dimensions and thickness
+- optional collision on Color and Texture Panels
+- copying and pasting panel settings with the Data Display Probe
 
 No browser or external webpage is required.
 

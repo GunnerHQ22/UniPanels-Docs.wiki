@@ -113,11 +113,15 @@ Depending on what the source exposes, this can include:
 
 ## Using a Value
 
-Once you find the value you want, select:
+Select a value and use the action in its details pane. When adding an ordinary readout, it becomes a Content entry associated with the current source slot. When the browser was opened from a chart or indicator editor, it selects that entry's source field instead.
 
-**Use This Value**
+## Numerical Values for Charts and Indicators
 
-The selected value is assigned through the existing source configuration for the current source slot.
+[[Charts]] and [[Indicators]] require supported numerical values. A category may contain both numerical values and text or boolean values; not every row is suitable for a chart or indicator.
+
+Choose the actual numerical field, such as stored energy, amount or capacity, rather than a formatted description containing extra text. Dedicated integrations can expose numerical values alongside other information.
+
+Charts are available on Advanced Panels. Indicators are available on Basic and Advanced Panels.
 
 ## Data Availability
 

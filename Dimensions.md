@@ -29,6 +29,17 @@ Maximum supported sizes:
 
 Unsupported size controls are hidden automatically.
 
+## Optional Collision
+
+**Color Panels** and **Texture Panels** have a **Collision** toggle on the Dimensions page.
+
+- Collision is **Off by default**, including for existing decorative panels without an enabled setting.
+- When enabled, collision follows the configured panel thickness across the main block and expanded parts.
+- Collision is independent of body and border visibility.
+- The setting is saved with the panel.
+
+This toggle applies to Color and Texture Panels. Basic and Advanced Panels retain their existing collision behavior.
+
 ## Directional Resizing
 
 Resizable panels use a directional resize control.

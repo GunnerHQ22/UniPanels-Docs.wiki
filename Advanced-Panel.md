@@ -166,9 +166,11 @@ See [[Groups and Synchronized Scrolling]].
 The Advanced Panel provides two update options:
 
 - **Regular polling** — refresh source data at the selected interval.
-- **Eco mode** — refresh when source changes are detected.
+- **Eco mode** — refresh when source block-state changes are detected.
 
 Charts maintain their own sampling schedules for their selected history windows.
+
+Use Normal polling when ordinary readouts or indicators must follow energy, fluid or inventory changes that do not change the source's block state. Charts continue their scheduled numerical sampling in either mode. See [[Refresh Rate and Eco Mode]].
 
 ## Configuration GUI
 
@@ -192,7 +194,7 @@ The [[Data Display Probe]] also provides **Copy Panel** and **Paste Panel** mode
 
 Use these modes to reuse configurations on compatible panels.
 
-The **All Settings** scope excludes source links. Copying settings does not duplicate live chart history.
+The **All** scope excludes source links and polling settings. Copying settings does not duplicate live chart history. Pasting requires the same panel type; use the dedicated Sources scope when transferring Advanced Panel links.
 
 ## Typical Uses
 
@@ -217,3 +219,6 @@ See:
 - [[Source Data Categories]]
 - [[Groups and Synchronized Scrolling]]
 - [[Compatibility]]
+- [[Indicators]]
+- [[Charts]]
+- [[Refresh Rate and Eco Mode]]

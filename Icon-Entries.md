@@ -58,6 +58,8 @@ The color editor provides:
 - Red, Green and Blue controls;
 - the current color value.
 
+The entry's text-color controls affect its label. The item icon keeps the colors of its Minecraft item model.
+
 ## Alignment
 
 Icon positioning is controlled through the Alignment inspector.
@@ -78,12 +80,13 @@ Fine horizontal and vertical positioning can also be adjusted using the alignmen
 
 ## Scrolling
 
-Eligible Icon Entries can scroll horizontally.
+Eligible Icon Entries can scroll horizontally or vertically.
 
 Scrolling settings include:
 
 - Scroll enabled/disabled;
 - scrolling speed.
+- scrolling direction: **Left**, **Right**, **Up** or **Down**, relative to the panel face.
 
 When the Icon Entry is not part of a group, these settings belong to the individual entry.
 
@@ -126,7 +129,7 @@ The preview can be zoomed and rotated without closing the editor.
 
 ## Returning to Content
 
-Use **Back** to return to the Content list.
+Use **Back**, or press **Escape** from the entry editor, to return to the Content list.
 
 The browser-style navigation system also allows you to use **Forward** to return to the Icon Entry editor if needed.
 

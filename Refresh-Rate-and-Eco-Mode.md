@@ -60,11 +60,15 @@ the panel normally checks for updates approximately once per second.
 
 ## Eco Mode
 
-**Eco Mode** uses UniPanels' existing source-change detection behavior.
+**Eco Mode** refreshes ordinary source data when UniPanels detects a source **block-state change**, without waiting for the Normal refresh interval.
 
-Instead of relying only on frequent polling, the panel can react when relevant source changes are detected.
+The Refresh Interval setting applies to **Normal mode only**. Its saved value is retained when switching modes.
 
 This can reduce unnecessary refresh work for sources that remain unchanged for long periods.
+
+Energy, fluid or inventory contents can change without changing the block state. Eco mode does not guarantee ordinary source entries or indicator values update for those changes. Use **Normal mode** when monitoring such values.
+
+A block-state change includes a source changing state such as powered/active; it is different from a numerical value changing inside a block entity.
 
 ## Choosing Between Normal and Eco
 
@@ -78,7 +82,35 @@ Use **Eco Mode** when:
 
 - the source changes infrequently;
 - constant polling is unnecessary;
-- you want updates to react primarily to detected source changes.
+- the changes you need to monitor are reflected in the source's block state.
+
+## Where to Configure Polling
+
+Open **Sources** and use the **Polling** controls. In compact layouts, select **Polling...** to open them.
+
+Choose **Mode: Normal** or **Mode: Eco**. The refresh slider is for Normal mode and ranges from 1 to 200 ticks.
+
+These controls apply to Basic and Advanced Panels. Color and Texture Panels do not poll block data sources.
+
+## Charts Use Their Own Schedule
+
+Advanced Panel [[Charts]] have independent history sampling:
+
+| History window | Sample interval |
+| --- | --- |
+| 1 minute | 20 ticks, normally 1 second |
+| 5 minutes | 100 ticks, normally 5 seconds |
+| 30 minutes | 600 ticks, normally 30 seconds |
+
+Chart sampling continues in Eco mode and does not use the Normal refresh slider. It can acquire numerical data even when no block-state change occurs, so charts still perform scheduled source checks in Eco mode.
+
+Each chart retains up to 60 valid samples. Chart intervals are based on game ticks; if the server runs slowly, the same number of ticks takes longer in real time.
+
+## Refresh Rate and FPS
+
+Polling controls source-data acquisition on the server. Drawing visible entries is separate client work.
+
+Eco mode or a slower Normal interval can reduce data-update work, but neither stops populated panels from being drawn each frame. A low server tick cost therefore does not guarantee high FPS when many panels are visible.
 
 ## Existing Settings
 
@@ -97,3 +129,5 @@ A fast-changing machine value may benefit from a lower interval, while a storage
 - [[Data Sources]]
 - [[Source Data Categories]]
 - [[Compatibility]]
+- [[Charts]]
+- [[Indicators]]

@@ -80,6 +80,20 @@ For example:
 - texture mapping uses the mapping inspector;
 - visibility controls remain directly accessible from the Appearance page.
 
+## Indicator Appearance and Gradients
+
+Indicators have their own appearance controls in the entry editor, opened from **Content**.
+
+These include fill, background, border and value-label settings. Radial indicators also offer needle settings. Supported indicator parts can use solid colors or configurable gradients, with adjustable point positions, colors and opacity.
+
+These entry settings are separate from the panel's surface colors and textures. See [[Indicators]]. Charts likewise have their own line/bar, axis and value colors; see [[Charts]].
+
+## Collision and Visibility
+
+On Color and Texture Panels, physical collision is controlled under **Dimensions**, separately from Appearance.
+
+Collision is Off by default. Hiding the body or border does not change the Collision setting.
+
 ## Live Preview
 
 The Appearance page supports the UniPanels **Live Preview**.
@@ -112,3 +126,5 @@ Unsupported controls are not shown.
 - [[Texture Mapping]]
 - [[Dimensions]]
 - [[Content Entries]]
+- [[Indicators]]
+- [[Charts]]
