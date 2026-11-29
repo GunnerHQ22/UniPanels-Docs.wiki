@@ -9,6 +9,9 @@ It allows you to create native Minecraft display panels using:
 - block and source data
 - custom text
 - item icons
+- line and bar charts
+- linear and radial indicators
+- indicator gradients
 - colors
 - block textures
 - scrolling content
@@ -39,6 +42,8 @@ Start here:
 - [[Content Entries]]
 - [[Text Entries]]
 - [[Icon Entries]]
+- [[Indicators]]
+- [[Charts]]
 - [[Groups and Synchronized Scrolling]]
 
 ## Data Sources
