@@ -33,18 +33,18 @@ See [[Panel Types]] for a comparison.
 
 ## Opening the Editor
 
-Interact with a placed panel to open the UniPanels configuration interface.
+Interact with a placed panel to open the UniPanels configuration interface on **Content**, its default home page.
 
 The available sections depend on the panel type.
 
 Common sections include:
 
-- **Overview** — summary of the current panel.
 - **Content** — add and edit text, icons, indicators and charts where supported; manage the source values selected for display.
 - **Appearance** — configure colors, textures and visibility.
 - **Sources** — configure data sources where supported.
 - **Groups** — manage synchronized scrolling groups.
 - **Dimensions** — configure physical size and thickness.
+- **Overview** — summary of the current panel, at the end of the category list.
 
 ## Navigation
 
@@ -58,7 +58,17 @@ At the top of the interface you can use:
 
 Subpages such as the Icon Browser, Texture Browser and Source Data Browser remain inside the main UniPanels interface instead of opening separate configuration screens.
 
-Pressing **Escape** from an entry editor returns to Content before closing the GUI. **Home** closes the preview and restores the main category navigation.
+Pressing **Escape** from an entry editor returns to Content before closing the GUI. **Home** returns to Content, closes the preview and restores the main category navigation. Breadcrumbs describe the current location; use Back and Forward to navigate history.
+
+## Editing Workspace
+
+The left side switches between main categories and Live Preview. Indicator tabs use the center for component selection and the right side for detailed properties. Text and Icon editors retain Data, Style and Layout tabs; Chart retains Data, Shape, Style, Scale, View and Layout. Browsers keep a wider results list with selection details on the right.
+
+Color, gradient, alignment, group and texture-mapping controls remain integrated into the workspace. Property panes scroll independently when needed. Very short windows show a size hint when a detailed inspector cannot fit; increase the window height to continue.
+
+Selecting an item or texture first shows an enlarged candidate preview. Choose **Use Icon** or **Use Texture** to apply it. Leaving the browser without using the candidate preserves the existing choice. Use **Apply** where offered for edited drafts; a highlighted result alone is not confirmation.
+
+The default interface uses Roboto typography. The JVM launch option `-Dunipanels.gui.font=classic` restores Classic GUI typography without changing saved panel settings or in-world text. Workspace proportions remain consistent across Minecraft GUI scales, subject to minimum sizes, compact fallback and space reserved for overlays.
 
 ## Your First Data Display
 

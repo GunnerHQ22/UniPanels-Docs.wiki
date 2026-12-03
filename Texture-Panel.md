@@ -37,8 +37,10 @@ The browser allows you to:
 
 - search block textures;
 - select a texture;
-- inspect the current selection;
+- inspect an enlarged candidate preview;
 - use Live Preview.
+
+Choose **Use Texture** to commit the selected candidate; browsing alone leaves the existing texture unchanged. Appearance also shows a read-only overview of all seven surface textures with square previews.
 
 ## Texture Mapping
 

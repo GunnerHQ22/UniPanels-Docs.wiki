@@ -31,7 +31,9 @@ You can:
 - inspect the selected texture;
 - preview the result on the panel.
 
-Selecting a texture updates the currently selected mapping target.
+Selecting a texture stages a candidate and shows an enlarged preview on the right. Choose the surface-specific button, such as **Use for Top** or **Use for Border**, to commit it to that surface and return to Appearance. The button names the destination while you browse. Leaving without using the candidate preserves the configured texture.
+
+Open **Mapping** or **Texture mapping...** where offered to edit the current surface’s mapping in the right inspector. Choose the surface target before changing its settings; use the existing return/Properties controls to leave detailed editing. No floating mapping window is required.
 
 ## Mapping Targets
 

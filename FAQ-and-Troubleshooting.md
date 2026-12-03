@@ -98,6 +98,18 @@ Yes. Use the [[Data Display Probe]] in Copy Panel and Paste Panel modes. Shift-s
 
 The destination must be the same panel type. All excludes source links and polling; the dedicated Sources scope transfers those Advanced Panel settings. Chart history is not duplicated.
 
+## Why does selecting an icon or texture not change the panel yet?
+
+Browser selection is a preview. Choose **Use Icon** or **Use Texture** to confirm the candidate. The browser’s enlarged preview is independent of panel size, label and alignment. Leaving without using it keeps the configured choice.
+
+## Where are the editor pop-ups?
+
+Color, gradient, alignment, mapping and group controls are integrated into the workspace. Select an option or Indicator component, then edit its properties on the right. Text, Icon and Chart retain their direct property tabs.
+
+## Why does Home open Content instead of Overview?
+
+Content is now the default home page. Overview remains the last main-navigation category and summarizes the current configuration.
+
 ## Why is an entry using a different scroll speed?
 
 Check whether the entry belongs to a synchronized group.
@@ -261,12 +273,12 @@ UniPanels renders its panels natively inside Minecraft.
 
 Try:
 
-- changing Minecraft GUI Scale;
+- increasing window height, especially for detailed inspectors;
 - resizing the game window;
 - checking whether a recipe/item browser such as REI or EMI is visible;
 - reopening the panel editor.
 
-UniPanels is designed to reserve space for common item-browser layouts, but unusual GUI configurations may still require adjustment.
+UniPanels keeps workspace proportions across GUI scales and reserves space for common item-browser layouts. Minimum sizes and compact fallback still apply; a very short window can require more height for detailed inspectors. Unusual overlays may need adjustment.
 
 ## A setting disappeared after reopening the game. What should I do?
 

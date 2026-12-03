@@ -19,6 +19,21 @@ An Advanced Panel can contain multiple chart entries using values from its linke
 
 See [[Data Sources]] and [[Source Data Categories]].
 
+## Editor Tabs
+
+The Chart editor keeps direct property controls:
+
+| Tab | Controls |
+| --- | --- |
+| Data | Numerical Source and History window. |
+| Shape | Line/Bars, Size, line/marker sizing or bar width as applicable. |
+| Style | Plot, axes/grid and value-label colors. Grid styling derives from the axes color. |
+| Scale | Automatic or Fixed range; fixed minimum and maximum appear when needed. |
+| View | Label size and supported visibility options. |
+| Layout | Alignment and placement. |
+
+Select a history preset to see its sampling explanation. Numerical source browsing uses an explicit **Use for Chart** action; selecting a result first shows its details.
+
 ## Source Values
 
 Charts require a supported numerical source value.
@@ -65,6 +80,8 @@ Each chart retains up to **60 samples**.
 | **1 minute** | Once per second |
 | **5 minutes** | Once every 5 seconds |
 | **30 minutes** | Once every 30 seconds |
+
+Intervals are measured in game ticks: 20, 100 or 600 ticks. At the normal 20 ticks per second these correspond to the times above; a slow server takes longer in real time.
 
 As new samples are recorded, the oldest samples are replaced.
 

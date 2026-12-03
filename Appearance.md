@@ -18,7 +18,7 @@ This makes it possible to create anything from a fully framed display to a more 
 
 Color Panels provide configurable surface colors.
 
-Selecting a color opens the contextual Color editor.
+Selecting a color opens the right-side Color inspector. Compact presets sit in a distinct padded section; R, G and B labels use their channel colors, and the current-color preview stays fixed beside its code.
 
 The Color editor provides:
 
@@ -39,14 +39,16 @@ The Texture Browser allows you to:
 - search available block textures;
 - browse matching results;
 - select a texture;
-- inspect the current selection;
+- inspect an enlarged candidate preview and its identifier;
 - use Live Preview while editing.
 
-See [[Texture Mapping]] for detailed surface-mapping controls.
+Select **Use Texture** to commit the candidate. Merely highlighting a result does not replace the configured texture. Mapping remains an integrated inspector. See [[Texture Mapping]] for detailed surface-mapping controls.
 
 ## Surface-Specific Appearance
 
-Texture Panels can apply texture settings to different parts of the panel.
+When no detailed property is selected, Color and Texture Panels show a read-only overview on the right: each surface name has a square swatch with spacing between rows. These are summaries, not buttons.
+
+Color Panels can set individual surface colors; Texture Panels can apply texture settings to different parts of the panel.
 
 Supported targets may include:
 

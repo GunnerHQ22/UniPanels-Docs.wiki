@@ -21,9 +21,11 @@ A new Text Entry is added to the panel and can then be configured from its edito
 
 **+ Text** creates custom text. To display a changing block value, browse **Sources** and add that source value instead. Source-based text offers formatting for the selected value; it does not turn the source into freely editable custom text.
 
-## General
+## Editor Tabs
 
-The General section contains the main text value.
+Use **Data** for custom text or source-value settings, **Style** for size/color and supported formatting, and **Layout** for alignment and eligible scrolling/group controls. Detailed controls stay inside the workspace.
+
+The Data section contains the main text value.
 
 You can edit the displayed text directly from the Text Entry workspace.
 

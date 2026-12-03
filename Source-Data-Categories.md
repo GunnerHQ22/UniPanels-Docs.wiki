@@ -48,18 +48,7 @@ Capability values are only shown when the selected source exposes them.
 
 Supported NBT values can also appear in the Source Data Browser.
 
-NBT data may contain nested structures.
-
-UniPanels preserves this hierarchy instead of flattening everything into one long list.
-
-Example:
-
-```text
-NBT
-└── inventory
-    ├── size
-    └── items
-```
+The generic NBT provider exposes supported **top-level** scalar fields and limited scalar-list previews; it is not a complete nested NBT explorer. Field meanings, units and numeric mode codes belong to the owning mod. A value may repeat information exposed by a dedicated provider.
 
 ## Mod-Specific Categories
 
@@ -74,6 +63,14 @@ Current optional integrations include:
 These integrations can expose additional source values beyond the generic discovery system.
 
 See [[Compatibility]].
+
+## Similar Names and Capability Views
+
+Different categories can expose the same underlying field. **Mekanism > Redstone** is a named integer alias of the saved `redstone` field also visible as **NBT Redstone**; it is not a separate live signal-strength measurement. **NBT Current Redstone** is the different `currentRedstone` key. UniPanels does not assume those keys are interchangeable. The owning mod defines numeric mode codes.
+
+Capabilities can expose distinct or overlapping inventory, fluid and energy views. View labels distinguish those interfaces; view numbers do not identify a particular face. Identical current amounts alone do not prove that two views are the same storage. Existing source keys remain valid; do not add overlapping views together.
+
+For inventory data, Slots means total exposed slots, Non Empty Slots counts occupied slots, and Detailed Slots is the number with individual details exposed (up to 54). A slot’s Count is its stack amount. Generic fluid quantities use mB and generic energy capability quantities use FE; capacity is not transfer rate.
 
 ## Nested Categories
 
@@ -109,7 +106,8 @@ Depending on what the source exposes, this can include:
 - category;
 - source key or path;
 - value type;
-- current value.
+- current value;
+- explanations of the category, value type and supported field meaning.
 
 ## Using a Value
 

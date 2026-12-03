@@ -42,7 +42,7 @@ Unusual GUI Scale values, custom UI mods or heavily modified screen layouts may 
 - reduced available workspace;
 - unusual preview sizing.
 
-If this occurs, try adjusting Minecraft GUI Scale or temporarily hiding conflicting overlays.
+The workspace is normalized to keep its proportions across GUI scales, with compact/minimum-size fallback and reserved overlay space. Very short or unusually wide windows can still leave too little height for detailed color, alignment or gradient controls. A size hint is shown instead of overlapping controls; increase window height. Changing GUI Scale alone does not necessarily create more workspace. Temporarily hide conflicting overlays when investigating.
 
 ## Live Preview
 
@@ -112,7 +112,7 @@ See [[Panel Types]], [[Indicators]] and [[Charts]].
 
 Focused user testing and automated checks cover the current GUI and rendering work. Multiplayer environments, Fabulous graphics and shader packs still need broader validation.
 
-Decorative collision has been exercised at different sizes, thicknesses and orientations; save/reload and multiplayer synchronization still need dedicated regression confirmation. Targeted probe-rendering fixes and Iceberg tooltip compatibility also need final in-game regression checks.
+Saved-configuration and clipboard fixtures cover persistence contracts; they are not a replacement for loading a copy of a real older gameplay world. Multiplayer synchronization, optional integration combinations, targeted probe rendering and Iceberg behavior still need manual in-game regression checks. Isolated native GUI screenshots use test fixtures and should not be presented as gameplay screenshots.
 
 ## Texture Mapping
 

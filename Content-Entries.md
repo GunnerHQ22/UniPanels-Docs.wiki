@@ -16,7 +16,7 @@ Scrolling and synchronized groups control how eligible entries move; they are no
 
 ## Content List
 
-The Content page shows the entries currently configured on the panel.
+The Content page opens by default and shows the entries currently configured on the panel. **Home** returns here; **Overview** remains available at the end of the main category list.
 
 From here you can:
 
@@ -154,7 +154,7 @@ See [[Indicators]] for linear/radial options, range bounds, gradients and value 
 
 Selecting an entry opens its editor inside the UniPanels workspace.
 
-The controls shown depend on the entry type. Text, icons, charts and indicators each expose the settings relevant to their content.
+Text and Icon entries use **Data / Style / Layout** tabs. Charts use **Data / Shape / Style / Scale / View / Layout**. Indicators use **Data / Shape / Style / Value / Layout**, with component selection in the center and the selected component’s properties on the right. These controls remain within the workspace; colors, gradients, alignment and groups use integrated inspectors.
 
 Use **Back** and **Forward** to navigate between pages. Pressing **Escape** from an entry editor returns to Content before closing the panel GUI.
 

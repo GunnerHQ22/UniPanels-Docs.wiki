@@ -35,8 +35,6 @@ The page displays the available source slots and their current state.
 Depending on the panel type, you can:
 
 - select a source slot;
-- add a source;
-- change an existing source;
 - remove a source;
 - inspect source information;
 - configure which value should be used.
@@ -51,7 +49,9 @@ Each slot is independent.
 
 A slot may contain a different source block and can be configured separately from the others.
 
-The selected slot determines which source is being inspected or configured.
+The selected slot determines which source is being inspected or configured. A linked source offers **Configure Source...** and, on Advanced Panels, **Remove** near the top of the right details pane. There are no Add or Change buttons: remote linking uses the probe.
+
+An empty slot shows linking instructions and copy/paste guidance instead of source actions. In Link Sources mode, Shift-scroll chooses a slot, right-click records a source there, Shift-right-click a source uses the first empty slot, and Shift-right-click the Advanced Panel applies the probe’s recorded set. Copy/Paste transfers compatible settings; All deliberately preserves destination source links and polling. See [[Data Display Probe]].
 
 ## Linking a Source
 
@@ -93,7 +93,10 @@ Selecting a value can show information such as:
 - category;
 - key/path;
 - type;
-- current value.
+- current value;
+- category, value-type and field explanations where available.
+
+Capability rows include inventory/fluid/energy view numbers to distinguish overlapping interfaces. A view number is not a side number; do not sum overlapping views. Descriptions explain known fields without guessing the meaning of arbitrary mod-specific NBT.
 
 Use **Use This Value** to assign the selected value using the existing source configuration.
 

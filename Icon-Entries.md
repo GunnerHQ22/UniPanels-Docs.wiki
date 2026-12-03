@@ -30,7 +30,9 @@ The browser allows you to:
 - inspect the currently selected item;
 - use Live Preview while making a selection.
 
-Selecting an item updates the current Icon Entry.
+Selecting an item stages a candidate and shows an enlarged preview, name and identifier on the right. Choose **Use Icon** to apply it and return to the Icon editor. Leaving without using it keeps the previously configured icon. The enlarged browser preview shows the resource itself; Live Preview shows the configured panel.
+
+Use **Data / Style / Layout** for the entry’s existing selection/label, visual and placement controls.
 
 ## Label
 

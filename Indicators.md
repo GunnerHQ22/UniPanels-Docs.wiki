@@ -23,6 +23,18 @@ On an Advanced Panel, values can come from any of its linked source slots. The c
 
 See [[Data Sources]] and [[Source Data Categories]].
 
+## Editor Tabs and Components
+
+Use **Data**, **Shape**, **Style**, **Value** and **Layout** above the center/right workspace.
+
+- **Data:** select Current Value, Minimum or Maximum, then edit that component on the right. Bounds offer Manual or Source modes.
+- **Shape:** choose the indicator type and its applicable dimensions, direction or radial geometry.
+- **Style:** select Fill, Background, Border, Needle or Ticks where applicable; edit that component’s settings on the right.
+- **Value:** configure the label, placement and number formatting, including precision, prefix and suffix.
+- **Layout:** position the entry within the panel.
+
+Component summaries show the current configuration. A disabled graphical part can still be selected to edit or enable it. Component selection and fine controls have independent scrolling. Color and gradient controls replace the right inspector’s contents rather than opening a floating window; use **Properties** to return when offered.
+
 ## Range Settings
 
 Each indicator has three value settings:

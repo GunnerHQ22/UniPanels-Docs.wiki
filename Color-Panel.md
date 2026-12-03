@@ -33,7 +33,7 @@ See [[Content Entries]].
 
 ## Appearance
 
-The panel surface can use configurable colors.
+Each supported surface can use its own color. The Appearance page’s default right pane summarizes Face, Border, Left, Right, Top, Bottom and Back with square swatches and spaced labels. Select a color property to use the integrated right-side inspector.
 
 Body and border visibility can also be controlled.
 
